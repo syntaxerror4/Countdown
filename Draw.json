@@ -1,5 +1,13 @@
 [
   {
+    "drawNumber": 454,
+    "drawDateTime": "November 23, 2026 at 12:52:16 UTC",
+    "drawName": "Provincial Nominee Program",
+    "drawSize": 1999,
+    "drawCRS": 673,
+    "drawCutOff": "July 31, 2026 at 3:50:44 UTC"
+  },
+  {
     "drawNumber": 453,
     "drawDateTime": "October 28, 2026 at 10:34:14 UTC",
     "drawName": "Transport Occupations, 2026-Version 2",
@@ -70,13 +78,5 @@
     "drawSize": 733,
     "drawCRS": 725,
     "drawCutOff": "September 17, 2026 at 01:36:17 UTC"
-  },
-  {
-    "drawNumber": 444,
-    "drawDateTime": "September 16, 2026 at 12:44:28 UTC",
-    "drawName": "Senior managers with Canadian Work Experience, 2026-Version 1",
-    "drawSize": 250,
-    "drawCRS": 389,
-    "drawCutOff": "September 01, 2026 at 23:05:13 UTC"
   }
 ]
