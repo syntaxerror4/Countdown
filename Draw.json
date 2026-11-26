@@ -1,5 +1,13 @@
 [
   {
+    "drawNumber": 456,
+    "drawDateTime": "November 26, 2026 at 12:52:00 UTC",
+    "drawName": "STEM occupations, 2026-Version 3",
+    "drawSize": 600,
+    "drawCRS": 547,
+    "drawCutOff": "December 02, 2025 at 16:52:51 UTC"
+  },
+  {
     "drawNumber": 455,
     "drawDateTime": "November 25, 2026 at 14:01:50 UTC",
     "drawName": "French-Language proficiency 2026-Version 2",
@@ -70,13 +78,5 @@
     "drawSize": 3500,
     "drawCRS": 476,
     "drawCutOff": "May 28, 2026 at 16:55:23 UTC"
-  },
-  {
-    "drawNumber": 446,
-    "drawDateTime": "September 29, 2026 at  10:19:21 UTC",
-    "drawName": "Canadian Experience Class",
-    "drawSize": 2000,
-    "drawCRS": 518,
-    "drawCutOff": "February 13, 2026 at 20:48:08 UTC"
   }
 ]
