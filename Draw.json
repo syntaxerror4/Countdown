@@ -1,5 +1,13 @@
 [
   {
+    "drawNumber": 455,
+    "drawDateTime": "November 25, 2026 at 14:01:50 UTC",
+    "drawName": "French-Language proficiency 2026-Version 2",
+    "drawSize": 6000,
+    "drawCRS": 401,
+    "drawCutOff": "September 12, 2026 at 21:59:55 UTC"
+  },
+  {
     "drawNumber": 454,
     "drawDateTime": "November 23, 2026 at 12:52:16 UTC",
     "drawName": "Provincial Nominee Program",
@@ -70,13 +78,5 @@
     "drawSize": 2000,
     "drawCRS": 518,
     "drawCutOff": "February 13, 2026 at 20:48:08 UTC"
-  },
-  {
-    "drawNumber": 445,
-    "drawDateTime": "September 28, 2026 at 10:41:06 UTC",
-    "drawName": "Provincial Nominee Program",
-    "drawSize": 733,
-    "drawCRS": 725,
-    "drawCutOff": "September 17, 2026 at 01:36:17 UTC"
   }
 ]
