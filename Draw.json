@@ -1,5 +1,13 @@
 [
   {
+    "drawNumber": 461,
+    "drawDateTime": "December 17, 2026 at 11:58:56 UTC",
+    "drawName": "Researchers with Canadian Work Experience, 2026-Version 2",
+    "drawSize": 500,
+    "drawCRS": 518,
+    "drawCutOff": "October 6, 2026 at 16:31:49 UTC"
+  },
+  {
     "drawNumber": 460,
     "drawDateTime": "December 16, 2026 at 11:26:29 UTC",
     "drawName": "French-Language proficiency 2026-Version 2",
@@ -70,13 +78,5 @@
     "drawSize": 5000,
     "drawCRS": 407,
     "drawCutOff": "July 13, 2026 at 19:22:00 UTC"
-  },
-  {
-    "drawNumber": 451,
-    "drawDateTime": "October 26, 2026 at 10:38:23 UTC",
-    "drawName": "Provincial Nominee Program",
-    "drawSize": 792,
-    "drawCRS": 761,
-    "drawCutOff": "April 03, 2026 at 18:00:26 UTC"
   }
 ]
